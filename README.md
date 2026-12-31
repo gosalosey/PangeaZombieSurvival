@@ -6,12 +6,12 @@ An open-ended zombie survival sandbox for Windows. Dig anywhere, build a base, f
 
 ## Download
 
-You need about 9 GB of free space while installing, and 5 GB afterwards.
+You need about 10 GB of free space while installing, and 6 GB afterwards.
 
 **The easy way**
 
 1. Get **[Download-Pangea.bat](https://github.com/gosalosey/PangeaZombieSurvival/releases/latest/download/Download-Pangea.bat)** and put it in the folder where you want the game.
-2. Double-click it. It downloads the game (about 2.8 GB), checks it and unpacks it.
+2. Double-click it. It downloads the game (about 3.5 GB), checks it and unpacks it.
 3. Open the folder `Pangea Zombie Survival` and start `Pangea Zombie Survival.exe`.
 
 **By hand**
@@ -20,7 +20,7 @@ GitHub does not take files over 2 GB, so the game comes in parts. Download every
 
 Windows may say "Windows protected your PC", because the game is not signed by a company. Choose **More info**, then **Run anyway**.
 
-**You need:** Windows 10 or 11 (64-bit) and a graphics card. If it runs slowly, choose a lower quality under Options, Graphics. If you have a strong card, try Ultra.
+**You need:** Windows 10 or 11 (64-bit) and a graphics card. If it runs slowly, choose a lower quality under Options, Graphics. If you have a strong card, try Ultra or Cinematic. Mouse and keyboard or an Xbox controller.
 
 ## Play together
 
@@ -36,16 +36,21 @@ There is no separate server program yet. One person hosts from inside the game, 
 ## What is in it
 
 - An endless world you can dig into, with cities, towns, farms, sewers, army bases, weather and seasons
-- Building in wood and stone, doors, traps, electricity, wells and farming
+- Your own survivor: faces, 40 hairstyles, make-up, clothes, hats, bows and glasses
+- More than 420 building pieces in many styles, from log cabin to modern, with furniture, electricity, wells and farming
+- Turrets, traps, electric fences, search lights and sirens to defend your base
+- A broken-down camper to repair and turn into a home on wheels
 - Cars, trucks, motorcycles and bicycles to repair, armour and lock
 - Six metals to mine, and a travelling blacksmith who makes tools and armor
 - Survivor camps with quests, people who move in with you, and traders who deal in bottle caps
-- Hordes every 7th night
+- Hordes that attack on random nights: nobody knows when
+- 296 little treasures to collect
 
 | | |
 |---|---|
 | ![Woods](pictures/woods.jpg) | ![Trader](pictures/trader.jpg) |
 | ![Blacksmith](pictures/blacksmith.jpg) | ![Mining with the miner's hat](pictures/mining.jpg) |
+| ![Creating a survivor](pictures/character.jpg) | ![The camper](pictures/camper.jpg) |
 
 The controls are in `README.txt` in the game folder. The Guide in the game (Tab, then Guide) explains the rest.
 
