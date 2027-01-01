@@ -108,7 +108,7 @@ There is no separate server program yet. One person hosts from inside the game, 
 - **Host:** start menu, Multiplayer, Host a world.
 - **Join in the same house:** Multiplayer, Join a friend. Open games show up by themselves.
 - **Join over the internet:** the host sets "Who can join" to "Also over the internet" and chooses a password. The Esc menu then shows the address to give to friends.
-- **If friends cannot get in:** forward port 28420 (TCP and UDP) to the host's computer in the router, or have everybody use the same private network program, such as Tailscale, ZeroTier or Radmin VPN.
+- **If friends cannot get in:** forward port 27420 (TCP and UDP) to the host's computer in the router, or have everybody use the same private network program, such as Tailscale, ZeroTier or Radmin VPN.
 
 **Admin mode:** the first start makes a file called `admin-password.txt` beside the game. Write a password on its last line, then press F1 in the game and type it. Keep that file to yourself.
 
