@@ -5,7 +5,7 @@
 ### The world ended. You didn't. Now dig in.
 
 An open-ended zombie survival sandbox for Windows.<br>
-Endless land, ground you can dig into anywhere, and the dead on your trail. **Alone or with up to 8 players.**
+Endless land, ground you can dig into anywhere, and the dead on your trail. **Alone, with up to 8 friends, or on your own server for 20.**
 
 [![Download](https://img.shields.io/badge/DOWNLOAD_FOR_WINDOWS-d9622b?style=for-the-badge)](https://github.com/gosalosey/PangeaZombieSurvival/releases/latest/download/Download-Pangea.bat)
 [![Newest version](https://img.shields.io/github/v/release/gosalosey/PangeaZombieSurvival?style=for-the-badge&label=newest%20version&color=3a3a3a)](https://github.com/gosalosey/PangeaZombieSurvival/releases/latest)
@@ -103,7 +103,11 @@ Windows may say "Windows protected your PC", because the game is not signed by a
 
 ## Play together
 
-There is no separate server program yet. One person hosts from inside the game, and the world is saved on their computer. Up to 8 people can play, the host included. Everybody needs the same version.
+**From inside the game:** one person hosts, and the world is saved on their computer. Up to 8 people can play, the host included.
+
+**On a server of your own:** start `Start-Server.bat` in the game folder. Up to 20 people can play, and nobody has to host. `SERVER.txt` beside it explains every step. To update a server, double-click `Update-Server.bat`; worlds, players and settings stay.
+
+Everybody needs the same version. Players get the newest one with `Update-Game.bat`.
 
 - **Host:** start menu, Multiplayer, Host a world.
 - **Join in the same house:** Multiplayer, Join a friend. Open games show up by themselves.
