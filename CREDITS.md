@@ -17,7 +17,7 @@ Recoloured, with falls, crawling and running made for this game. They are under 
 
 ## Sounds
 
-CC0 (public domain): Kenney "RPG Audio" and "Impact Sounds". From opengameart.org, all CC0: "Zombie Moans" and "Hungry Ghoul" (Darsycho), "Zombie Moans 01" (emopreben), "Undead Moans" (AntumDeluge), "Zombie, Skeleton, Monster Voice Effects" (ArcadeParty), "16 Monster Growls" (StarNinjas), "Zombies Sound Pack" (artisticdude), "Bear growls", "Monster snarls", "Monster or Beast Sounds" and "Engine Sounds" (pauliuw); by rubberduck "100 CC0 SFX", "100 CC0 SFX #2", "80 CC0 Creature SFX", "80 CC0 Creature SFX #2", "100 CC0 Metal and Wood SFX", "75 CC0 Breaking, Falling, Hit SFX", "25 CC0 Mud SFX"; by qubodup and independent.nu "37 Hits/Punches", "8 Wet Squish/Slurp Impacts", "12 Wet Towel Hitting/Falling/Punching Floor Sounds", "35 Wooden Cracks/Hits/Destructions", "5 Break/Crunch Impacts", "Swish: Bamboo Stick Weapon Swhoshes"; "Break Pumpkin" (TinyWorlds), "Car Sound Effects Pack" (GGBotNet), "Car Door SFX" and "Car Engine Start Up" (looneybits).
+CC0 (public domain): Kenney "RPG Audio" and "Impact Sounds". From opengameart.org, all CC0: "Zombie Moans" and "Hungry Ghoul" (Darsycho), "Female high-pitched scream SFX" (WuxiaScrub), "Female Scream 1" (Nocturnal_Vanguard), "Zombie Moans 01" (emopreben), "Undead Moans" (AntumDeluge), "Zombie, Skeleton, Monster Voice Effects" (ArcadeParty), "16 Monster Growls" (StarNinjas), "Zombies Sound Pack" (artisticdude), "Bear growls", "Monster snarls", "Monster or Beast Sounds" and "Engine Sounds" (pauliuw); by rubberduck "100 CC0 SFX", "100 CC0 SFX #2", "80 CC0 Creature SFX", "80 CC0 Creature SFX #2", "100 CC0 Metal and Wood SFX", "75 CC0 Breaking, Falling, Hit SFX", "25 CC0 Mud SFX"; by qubodup and independent.nu "37 Hits/Punches", "8 Wet Squish/Slurp Impacts", "12 Wet Towel Hitting/Falling/Punching Floor Sounds", "35 Wooden Cracks/Hits/Destructions", "5 Break/Crunch Impacts", "Swish: Bamboo Stick Weapon Swhoshes"; "Break Pumpkin" (TinyWorlds), "Car Sound Effects Pack" (GGBotNet), "Car Door SFX" and "Car Engine Start Up" (looneybits).
 Engines, tyres, thunder, heartbeat, wind, rain, night, birds, fire, animal voices and the fishing reel: made for this game in code.
 The title song "Pangea": composed for this game (Tools/make_music.py) and played with the instruments of the Versilian Community Sample Library, VSCO 2 CE (github.com/sgossner/VSCO-2-CE), CC0.
 
@@ -40,8 +40,8 @@ Made lighter, joined, cleaned or recoloured for this game.
 - "Armored Cabinet" by rayferric, CC BY 4.0, sketchfab.com/3d-models/d16736e243904210b938590a42c8ea88
 - "Army Uniform" by rajibkc, CC BY 4.0, sketchfab.com/3d-models/b8dc87c552624fe48f654361087253b2
 - "Assorted cartridges" by kirikom9000, CC BY 4.0, sketchfab.com/3d-models/5bbe41ff8c7942899a24a6c8b33590ba
-- "Backpack" by typhomnt, CC BY 4.0, sketchfab.com/3d-models/5655596f9efe47deb09df57a79b44e04
 - "Backpack" by lizedwards, CC BY 4.0, sketchfab.com/3d-models/94f5ad3433c54aa788cd0d65463027aa
+- "Backpack" by typhomnt, CC BY 4.0, sketchfab.com/3d-models/5655596f9efe47deb09df57a79b44e04
 - "Bandage Roll" by Tactical_Beard, CC BY 4.0, sketchfab.com/3d-models/dd33fad87aec468daeb0398ea4a6389f
 - "Beanie" by oluwaphemi, CC BY 4.0, sketchfab.com/3d-models/ff6dc83c818c4e2aa722cb89e6ada577
 - "Belt" by postal1443, CC BY 4.0, sketchfab.com/3d-models/14c017540bd64fda812557411a24b0d9
@@ -87,6 +87,7 @@ Made lighter, joined, cleaned or recoloured for this game.
 - "Gameready Farm Truck" by thunderpwn, CC BY 4.0, sketchfab.com/3d-models/0a2e77d28970460cbc891ab3d31f396b
 - "Gas Pump" by xrooshka, CC BY 4.0, sketchfab.com/3d-models/4354327e7c52491f9dda58bb2fc0b375
 - "Gas Station USSR" by milionna, CC BY 4.0, sketchfab.com/3d-models/59fd8a6af93f49cdbcf027710ddd6719
+- "Helicopter" by irs1182, CC BY 4.0, sketchfab.com/3d-models/91366449ce6842f784748a914e29d641
 - "Helmet" by naira001, CC BY 4.0, sketchfab.com/3d-models/a1328e74b0f44b4284af05eb2aa5cfb6
 - "High quality Suppressor" by LordCinn, CC BY 4.0, sketchfab.com/3d-models/bc186c0f44494475ab41da295af3697c
 - "Hoodie" by shedmon, CC BY 4.0, sketchfab.com/3d-models/bdd9d58e482546d98540c2bbc3f8660f
@@ -163,8 +164,8 @@ Made lighter, joined, cleaned or recoloured for this game.
 - "Sweet corn" by keithito, CC BY 4.0, sketchfab.com/3d-models/effa9692c0b64245aba9c163c991b21c
 - "T-shirt" by sirenko, CC BY 4.0, sketchfab.com/3d-models/00daf5abf6d44db9a310b8264ad0e834
 - "TAC Vertical grip" by artist_dudu, CC BY 4.0, sketchfab.com/3d-models/cf61913aeb2d422da63ba5d21aa09b1e
-- "Tent" by Tactical_Beard, CC BY 4.0, sketchfab.com/3d-models/9006af5d7af4491dbb573fdddaf8b30b
 - "Tent" by perlings, CC BY 4.0, sketchfab.com/3d-models/af33dfc172954f86a09fc30e7af6ffd7
+- "Tent" by Tactical_Beard, CC BY 4.0, sketchfab.com/3d-models/9006af5d7af4491dbb573fdddaf8b30b
 - "Tomato 2" by mosheca, CC BY 4.0, sketchfab.com/3d-models/201d42a9e5e54f1b836eff39a892ed88
 - "Towel" by maestronoov, CC BY 4.0, sketchfab.com/3d-models/d33491d3eaf845a78028afa842bf9970
 - "Traveler's backpack midpoly" by Kiratta, CC BY 4.0, sketchfab.com/3d-models/0c28971fd025403499530f44569a5c00
@@ -176,6 +177,7 @@ Made lighter, joined, cleaned or recoloured for this game.
 - "Wooden Bed" by shedmon, CC BY 4.0, sketchfab.com/3d-models/6a2744b34bc748fa8a42998ac4750567
 - "Worm L" by thimbrovsky, CC BY 4.0, sketchfab.com/3d-models/f9ab501593594f71a9c1371090ea9a14
 - "WW2 British Bren Ammo Pouch Photogrammetry Test" by dbksbvjkbkv, CC BY 4.0, sketchfab.com/3d-models/2225dea84eb4484fb001da955b2f0230
+- "Yellow Plane Biplane" by omarelone, CC BY 4.0, sketchfab.com/3d-models/1665d7c457d742648d4b4b07f42daaa6
 - "zil-130" by Ara_my45yt, CC BY 4.0, sketchfab.com/3d-models/b21ad606d20a467eac0e63e7d298488d
 - "ГАЗ-3221 Скорая помощь / GAZ-3221 Ambulance R.2" by grox777, CC BY 4.0, sketchfab.com/3d-models/f3daf79ea4e843c8a159e8ead7af6e74
 - "ПАЗ-652" by oldkestas, CC BY 4.0, sketchfab.com/3d-models/c45145941d114c85a575681079c61aff
